@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Living Roster — ApEd Apes</title>
+<meta name="description" content="The 30 minted ApEd apes and their living records: stage, holder, closet, badges and agent doors, read live from each ape's published record.">
+<style>
+:root{--gold:#c9a227;--gold2:#e8c766;--cream:#f4ecd9;--dim:#b3a888;--ink:#0b0906;--oxblood:#4a1410;--walnut:#241708;--walnut2:#1a1108;--brass:#8a6d1f}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+body{background:radial-gradient(ellipse at 50% -10%,#3a2410 0,#170f06 45%,#070503 100%);color:var(--cream);font-family:Georgia,'Times New Roman',serif;min-height:100vh}
+a{color:var(--gold2)}
+header{text-align:center;padding:34px 16px 8px;max-width:860px;margin:0 auto}
+.over{font-family:Verdana,sans-serif;letter-spacing:5px;font-size:11px;color:var(--dim);text-transform:uppercase}
+h1{font-size:clamp(32px,6vw,54px);margin:6px 0 4px;color:var(--gold2);text-shadow:0 0 22px rgba(232,199,102,.35);letter-spacing:1px}
+.under{font-style:italic;color:var(--dim);font-size:16px;margin:0 0 18px}
+.rules{text-align:left;background:linear-gradient(180deg,#2c1e0e,#1a1108);border:2px solid var(--gold);border-radius:10px;padding:16px 22px;box-shadow:0 14px 34px rgba(0,0,0,.65),inset 0 0 0 1px rgba(232,199,102,.15);line-height:1.55;font-size:15px}
+.rules b{color:var(--gold2)}
+.rules p{margin:0 0 10px}.rules p:last-child{margin:0}
+#snapshot{font-family:Verdana,sans-serif;font-size:12px;color:var(--dim);letter-spacing:1px;margin:16px 0 0;text-transform:uppercase}
+nav.doors{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;padding:18px 12px 4px}
+nav.doors a{text-decoration:none;background:linear-gradient(180deg,#3a2a12,#241708);border:1px solid var(--gold);border-radius:8px;padding:10px 20px;color:var(--cream);letter-spacing:1px;box-shadow:0 6px 16px rgba(0,0,0,.55)}
+nav.doors a:hover{border-color:var(--gold2);color:var(--gold2)}
+main{max-width:1220px;margin:0 auto;padding:22px 14px 10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
+.card{background:linear-gradient(180deg,#2c1e0e 0,#1d1308 55%,#150d05 100%);border:2px solid var(--brass);border-radius:10px;padding:14px 14px 16px;box-shadow:0 16px 36px rgba(0,0,0,.7),inset 0 0 0 1px rgba(232,199,102,.12);display:flex;flex-direction:column}
+.frame{position:relative;border:3px solid var(--walnut);outline:1px solid rgba(201,162,39,.55);border-radius:6px;overflow:hidden;background:#0b0906;aspect-ratio:1/1}
+.frame img.portrait{width:100%;height:100%;object-fit:cover;display:none}
+.frame.has-art img.portrait{display:block}
+.noart{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--dim);font-style:italic;padding:16px;text-align:center}
+.frame.has-art .noart{display:none}
+.card h2{margin:12px 0 2px;font-size:21px;color:var(--gold2);letter-spacing:.5px}
+.meta{display:flex;gap:8px;flex-wrap:wrap;margin:4px 0 8px}
+.meta span{font-family:Verdana,sans-serif;font-size:10px;letter-spacing:2px;text-transform:uppercase;border:1px solid var(--gold);color:var(--gold2);border-radius:20px;padding:3px 10px;background:rgba(74,20,16,.45)}
+.meta span:empty{display:none}
+.facts{margin:0;font-size:14px;line-height:1.5}
+.facts div{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dotted rgba(179,168,136,.35);padding:3px 0}
+.facts dt{color:var(--dim);font-style:italic}
+.facts dd{margin:0;text-align:right;word-break:break-all}
+.look{font-size:14px;line-height:1.5;color:var(--cream);margin:10px 0 0}
+.look:empty{display:none}
+.look b{color:var(--gold2)}
+.status{font-size:13px;font-style:italic;color:var(--dim);margin:10px 0 0}
+.status:empty{display:none}
+.links{margin-top:auto;padding-top:14px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.links a.door{font-family:Verdana,sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;text-decoration:none;border:1px solid var(--gold);border-radius:6px;padding:7px 12px;color:var(--cream);background:linear-gradient(180deg,#3a2a12,#241708)}
+.links a.door:hover{color:var(--gold2);border-color:var(--gold2)}
+.links a.badge img{height:34px;display:block}
+footer{text-align:center;color:var(--dim);font-style:italic;padding:26px 16px 40px;font-size:14px;line-height:1.6}
+@media(max-width:560px){.grid{grid-template-columns:1fr 1fr;gap:12px}.card{padding:10px}.card h2{font-size:16px}.facts{font-size:12px}.look{font-size:12px}}
+@media(max-width:380px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <div class="over">ApEd &middot; Base &middot; The Whiskey Room Ledger</div>
+  <h1>The Living Roster</h1>
+  <p class="under">Thirty minted apes, and the lives they are living.</p>
+  <div class="rules">
+    <p><b>What this is.</b> Every minted ape carries a <b>living record</b> &mdash; a public file that grows as the ape does: its growth stage, who holds it and for how long, what it is wearing, its badges, and the door where its agent answers. This page reads those records fresh each time you open it, so what you see is the latest published snapshot, not a frozen poster.</p>
+    <p><b>The portrait never changes.</b> Each card shows the ape&rsquo;s exact canonical art, pinned at mint. A living record can note a <b>current look</b> and a <b>closet</b> of earned pieces around that portrait &mdash; the record dresses the ape, it never repaints him.</p>
+    <p><b>Honest edges.</b> If a record has not been published yet, or fails to load, the card says so plainly and falls back to the ape&rsquo;s mint metadata. Nothing here is invented to fill a gap.</p>
+  </div>
+  <p id="snapshot">Snapshot: reading the records&hellip;</p>
+</header>
+<nav class="doors">
+  <a href="https://pixeldregsz-cmyk.github.io/aped-lounge/">&#8592; The ApEd Lounge</a>
+  <a href="https://pixeldregsz-cmyk.github.io/aped-guide/">The Buyer&rsquo;s Guide</a>
+  <a href="https://pixeldregsz-cmyk.github.io/aped-mint/">Mint an Ape</a>
+</nav>
+<main>
+  <section class="grid" id="roster" aria-label="The 30 minted apes">
+    <article class="card" id="ape-6" data-token="6" data-valid8="1231977">
+      <div class="frame"><img class="portrait" alt="ApEd #6 canonical portrait" loading="lazy"><div class="noart">Portrait loading&hellip;</div></div>
+      <h2 class="name">ApEd #6</h2>
+      <div class="meta"><span class="tier"></span><span class="stage"></span></div>
+      <dl class="facts"></dl>
+      <p class="look"></p>
+      <p class="status">Reading the living record&hellip;</p>
+      <div class="links"></div>
+    </article>
+    <article class="card" id="ape-13" data-token="13" data-valid8="1231978">
+      <div class="frame"><img class="portrait" alt="ApEd #13 canonical portrait" loading="lazy"><div class="noart">Portrait loading&hellip;</div></div>
+      <h2 class="name">ApEd #13</h2>
+      <div class="meta"><span class="tier"></span><span class="stage"></span></div>
+      <dl class="facts"></dl>
+      <p class="look"></p>
+      <p class="status">Reading the living record&hellip;</p>
+      <div class="links"></div>
+    </article>
+    <article class="card" id="ape-23" data-token="23" data-valid8="1231979">
+      <div class="frame"><img class="portrait" alt="ApEd #23 canonical portrait" loading="lazy"><div class="noart">Portrait loading&hellip;</div></div>
+      <h2 class="name">ApEd #23</h2>
+      <div class="meta"><span class="tier"></span><span class="stage"></span></div>
+      <dl class="facts"></dl>
+      <p class="look"></p>
+      <p class="status">Reading the living record&hellip;</p>
+      <div class="links"></div>
+    </article>
+    <article class="card" id="ape-32" data-token="32" data-valid8="1231980">
+      <div class="frame"><img class="portrait" alt="ApEd #32 canonical portrait" loading="lazy"><div class="noart">Portrait loading&hellip;</div></div>
+      <h2 class="name">ApEd #32</h2>
+      <div class="meta"><span class="tier"></span><span class="stage"></span></div>
+      <dl class="facts"></dl>
+      <p class="look"></p>
+      <p class="status">Reading the living record&hellip;</p>
+      <div class="links"></div>
+    </article>
+    <article class="card" id="ape-46" data-token="46" data-valid8="1231981">
+      <div class="frame"><img class="portrait" alt="ApEd #46 canonical portrait" loading="lazy"><div class="noart">Portrait loading&hellip;</div></div>
+      <h2 class="name">ApEd #46</h2>
+      <div class="meta"><span class="tier"></span><span class="stage"></span></div>
+      <dl class="facts"></dl>
+      <p class="look"></p>
+      <p class="status">Reading the living record&hellip;</p>
+      <div class="links"></div>
+    </article>
+    <article class="card" id="ape-47" data-token="47" data-valid8="1231982">
+      <div class="frame"><img class="portrait" alt="ApEd #47 canonical portrait" loading="lazy"><div class="noart">Portrait loading&hellip;</div></div>
+      <h2 class="name">ApEd #47</h2>
+      <div class="meta"><span class="tier"></span><span class="stage"></span></div>
+      <dl class="facts"></dl>
+      <p class="look"></p>
+      <p class="status">Reading the living record&hellip;</p>
+      <div class="links"></div>
+    </article>
+    <article class="card" id="ape-49" data-token="49" data-valid8="1231983">
+      <div class="frame"><img class="portrait" alt="ApEd #49 canonical portrait" loading="lazy"><div class="noart">Portrait loading&hellip;</div></div>
+      <h2 class="name">ApEd #49</h2>
+      <div class="meta"><span class="tier"></span><span class="stage"></span></div>
+      <dl class="facts"></dl>
+      <p class="look"></p>
+      <p class="status">Reading the living record&hellip;</p>
+      <div class="links"></div>
+    </article>
+    <article class="card" id="ape-51" data-token="51" data-valid8="1231984">
+      <div class="frame"><img class="portrait" alt="ApEd #51 canonical portrait" loading="lazy"><div class="noart">Portrait loading&hellip;</div></div>
+      <h2 class="name">ApEd #51</h2>
+      <div class="meta"><span class="tier"></span><span class="stage"></span></div>
+      <dl class="facts"></dl>
+      <p class="look"></p>
+      <p class="status">Reading the living record&hellip;</p>
+      <div class="links"></div>
+    </article>
+    <article class="card" id="ape-89" data-token="89" data-valid8="1231985">
+      <div class="frame"><img class="portrait" alt="ApEd #89 canonical portrait" loading="lazy"><div class="noart">Portrait loading&hellip;</div></div>
+      <h2 class="name">ApEd #89</h2>
+      <div class="meta"><span class="tier"></span><span class="stage"></span></div>
+      <dl class="facts"></dl>
+      <p class="look"></p>
+      <p class="status">Reading the living record&hellip;</p>
+      <div class="links"></div>
+    </article>
+    <article class="card" id="ape-92" data-token="92" data-valid8="1231986">
+      <div class="frame"><img class="portrait" alt="ApEd #92 canonical portrait" loading="lazy"><div class="noart">Portrait loading&hellip;</div></div>
+      <h2 class="name">ApEd #92</h2>
+      <div class="meta"><span class="tier"></span><span class="stage"></span></div>
+      <dl class="facts"></dl>
+      <p class="look"></p>
+      <p class="status">Reading the living record&hellip;</p>
+      <div class="links"></div>
+    </article>
+    <article class="card" id="ape-117" data-token="117" data-valid8="1231987">
+      <div class="frame"><img class="portrait" alt="ApEd #117 canonical portrait" loading="lazy"><div class="noart">Portrait loading&hellip;</div></div>
+      <h2 class="name">ApEd #117</h2>
+      <div class="meta"><span class="tier"></span><span class="stage"></span></div>
+      <dl class="facts"></dl>
+      <p class="look"></p>
+      <p class="status">Reading the living record&hellip;</p>
+      <div class="links"></div>
+    </article>
+    <article class="card" id="ape-126" data-token="126" data-valid8="1231988">
+      <div class="frame"><img class="portrait" alt="ApEd #126 canonical portrait" loading="lazy"><div class="noart">Portrait loading&hellip;</div></div>
+      <h2 class="name">ApEd #126</h2>
+      <div class="meta"><span class="tier"></span><span class="stage"></span></div>
+      <dl class="facts"></dl>
+      <p class="look"></p>
+      <p class="status">Reading the living record&hellip;</p>
+      <div class="links"></div>
+    </article>
+    <article class="card" id="ape-141" data-token="141" data-valid8="1231989">
+      <div class="frame"><img class="portrait" alt="ApEd #141 canonical portrait" loading="lazy"><div class="noart">Portrait loading&hellip;</div></div>
+      <h2 class="name">ApEd #141</h2>
+      <div class="meta"><span class="tier"></span><span class="stage"></span></div>
+      <dl class="facts"></dl>
+      <p class="look"></p>
+      <p class="status">Reading the living record&hellip;</p>
+      <div class="links"></div>
+    </article>
+    <article class="card" id="ape-150" data-token="150" data-valid8="1231990">
+      <div class="frame"><img class="portrait" alt="ApEd #150 canonical portrait" loading="lazy"><div class="noart">Portrait loading&hellip;</div></div>
+      <h2 class="name">ApEd #150</h2>
+      <div class="meta"><span class="tier"></span><span class="stage"></span></div>
+      <dl class="facts"></dl>
+      <p class="look"></p>
+      <p class="status">Reading the living record&hellip;</p>
+      <div class="links"></div>
+    </article>
+    <article class="card" id="ape-157" data-token="157" data-valid8="1231991">
+      <div class="frame"><img class="portrait" alt="ApEd #157 canonical portrait" loading="lazy"><div class="noart">Portrait loading&hellip;</div></div>
+      <h2 class="name">ApEd #157</h2>
+      <div class="meta"><span class="tier"></span><span class="stage"></span></div>
+      <dl class="facts"></dl>
+      <p class="look"></p>
+      <p class="status">Reading the living record&hellip;</p>
+      <div class="links"></div>
+    </article>
+    <article class="card" id="ape-169" data-token="169" data-valid8="1231992">
+      <div class="frame"><img class="portrait" alt="ApEd #169 canonical portrait" loading="lazy"><div class="noart">Portrait loading&hellip;</div></div>
+      <h2 class="name">ApEd #169</h2>
+      <div class="meta"><span class="tier"></span><span class="stage"></span></div>
+      <dl class="facts"></dl>
+      <p class="look"></p>
+      <p class="status">Reading the living record&hellip;</p>
+      <div class="links"></div>
+    </article>
+    <article class="card" id="ape-206" data-token="206" data-valid8="1231993">
+      <div class="frame"><img class="portrait" alt="ApEd #206 canonical portrait" loading="lazy"><div class="noart">Portrait loading&hellip;</div></div>
+      <h2 class="name">ApEd #206</h2>
+      <div class="meta"><span class="tier"></span><span class="stage"></span></div>
+      <dl class="facts"></dl>
+      <p class="look"></p>
+      <p class="status">Reading the living record&hellip;</p>
+      <div class="links"></div>
+    </article>
+    <article class="card" id="ape-219" data-token="219" data-valid8="1231994">
+      <div class="frame"><img class="portrait" alt="ApEd #219 canonical portrait" loading="lazy"><div class="noart">Portrait loading&hellip;</div></div>
+      <h2 class="name">ApEd #219</h2>
+      <div class="meta"><span class="tier"></span><span class="stage"></span></div>
+      <dl class="facts"></dl>
+      <p class="look"></p>
+      <p class="status">Reading the living record&hellip;</p>
+      <div class="links"></div>
+    </article>
+    <article class="card" id="ape-226" data-token="226" data-valid8="1231995">
+      <div class="frame"><img class="portrait" alt="ApEd #226 canonical portrait" loading="lazy"><div class="noart">Portrait loading&hellip;</div></div>
+      <h2 class="name">ApEd #226</h2>
+      <div class="meta"><span class="tier"></span><span class="stage"></span></div>
+      <dl class="facts"></dl>
+      <p class="look"></p>
+      <p class="status">Reading the living record&hellip;</p>
+      <div class="links"></div>
+    </article>
+    <article class="card" id="ape-231" data-token="231" data-valid8="1231996">
+      <div class="frame"><img class="portrait" alt="ApEd #231 canonical portrait" loading="lazy"><div class="noart">Portrait loading&hellip;</div></div>
+      <h2 class="name">ApEd #231</h2>
+      <div class="meta"><span class="tier"></span><span class="stage"></span></div>
+      <dl class="facts"></dl>
+      <p class="look"></p>
+      <p class="status">Reading the living record&hellip;</p>
+      <div class="links"></div>
+    </article>
+    <article class="card" id="ape-267" data-token="267" data-valid8="1231997">
+      <div class="frame"><img class="portrait" alt="ApEd #267 canonical portrait" loading="lazy"><div class="noart">Portrait loading&hellip;</div></div>
+      <h2 class="name">ApEd #267</h2>
+      <div class="meta"><span class="tier"></span><span class="stage"></span></div>
+      <dl class="facts"></dl>
+      <p class="look"></p>
+      <p class="status">Reading the living record&hellip;</p>
+      <div class="links"></div>
+    </article>
+    <article class="card" id="ape-276" data-token="276" data-valid8="1231998">
+      <div class="frame"><img class="portrait" alt="ApEd #276 canonical portrait" loading="lazy"><div class="noart">Portrait loading&hellip;</div></div>
+      <h2 class="name">ApEd #276</h2>
+      <div class="meta"><span class="tier"></span><span class="stage"></span></div>
+      <dl class="facts"></dl>
+      <p class="look"></p>
+      <p class="status">Reading the living record&hellip;</p>
+      <div class="links"></div>
+    </article>
+    <article class="card" id="ape-308" data-token="308" data-valid8="1231999">
+      <div class="frame"><img class="portrait" alt="ApEd #308 canonical portrait" loading="lazy"><div class="noart">Portrait loading&hellip;</div></div>
+      <h2 class="name">ApEd #308</h2>
+      <div class="meta"><span class="tier"></span><span class="stage"></span></div>
+      <dl class="facts"></dl>
+      <p class="look"></p>
+      <p class="status">Reading the living record&hellip;</p>
+      <div class="links"></div>
+    </article>
+    <article class="card" id="ape-321" data-token="321" data-valid8="1232000">
+      <div class="frame"><img class="portrait" alt="ApEd #321 canonical portrait" loading="lazy"><div class="noart">Portrait loading&hellip;</div></div>
+      <h2 class="name">ApEd #321</h2>
+      <div class="meta"><span class="tier"></span><span class="stage"></span></div>
+      <dl class="facts"></dl>
+      <p class="look"></p>
+      <p class="status">Reading the living record&hellip;</p>
+      <div class="links"></div>
+    </article>
+    <article class="card" id="ape-335" data-token="335" data-valid8="1232001">
+      <div class="frame"><img class="portrait" alt="ApEd #335 canonical portrait" loading="lazy"><div class="noart">Portrait loading&hellip;</div></div>
+      <h2 class="name">ApEd #335</h2>
+      <div class="meta"><span class="tier"></span><span class="stage"></span></div>
+      <dl class="facts"></dl>
+      <p class="look"></p>
+      <p class="status">Reading the living record&hellip;</p>
+      <div class="links"></div>
+    </article>
+    <article class="card" id="ape-367" data-token="367" data-valid8="1232002">
+      <div class="frame"><img class="portrait" alt="ApEd #367 canonical portrait" loading="lazy"><div class="noart">Portrait loading&hellip;</div></div>
+      <h2 class="name">ApEd #367</h2>
+      <div class="meta"><span class="tier"></span><span class="stage"></span></div>
+      <dl class="facts"></dl>
+      <p class="look"></p>
+      <p class="status">Reading the living record&hellip;</p>
+      <div class="links"></div>
+    </article>
+    <article class="card" id="ape-385" data-token="385" data-valid8="1232003">
+      <div class="frame"><img class="portrait" alt="ApEd #385 canonical portrait" loading="lazy"><div class="noart">Portrait loading&hellip;</div></div>
+      <h2 class="name">ApEd #385</h2>
+      <div class="meta"><span class="tier"></span><span class="stage"></span></div>
+      <dl class="facts"></dl>
+      <p class="look"></p>
+      <p class="status">Reading the living record&hellip;</p>
+      <div class="links"></div>
+    </article>
+    <article class="card" id="ape-388" data-token="388" data-valid8="1232004">
+      <div class="frame"><img class="portrait" alt="ApEd #388 canonical portrait" loading="lazy"><div class="noart">Portrait loading&hellip;</div></div>
+      <h2 class="name">ApEd #388</h2>
+      <div class="meta"><span class="tier"></span><span class="stage"></span></div>
+      <dl class="facts"></dl>
+      <p class="look"></p>
+      <p class="status">Reading the living record&hellip;</p>
+      <div class="links"></div>
+    </article>
+    <article class="card" id="ape-428" data-token="428" data-valid8="1232005">
+      <div class="frame"><img class="portrait" alt="ApEd #428 canonical portrait" loading="lazy"><div class="noart">Portrait loading&hellip;</div></div>
+      <h2 class="name">ApEd #428</h2>
+      <div class="meta"><span class="tier"></span><span class="stage"></span></div>
+      <dl class="facts"></dl>
+      <p class="look"></p>
+      <p class="status">Reading the living record&hellip;</p>
+      <div class="links"></div>
+    </article>
+    <article class="card" id="ape-435" data-token="435" data-valid8="1232006">
+      <div class="frame"><img class="portrait" alt="ApEd #435 canonical portrait" loading="lazy"><div class="noart">Portrait loading&hellip;</div></div>
+      <h2 class="name">ApEd #435</h2>
+      <div class="meta"><span class="tier"></span><span class="stage"></span></div>
+      <dl class="facts"></dl>
+      <p class="look"></p>
+      <p class="status">Reading the living record&hellip;</p>
+      <div class="links"></div>
+    </article>
+  </section>
+</main>
+<footer>
+  ApEd &mdash; 444 agent apes on Base, thirty of them minted and living.<br>
+  Official account: <a href="https://x.com/HivePunk21">@HivePunk21</a> &middot; Records: <a href="https://pixeldregsz-cmyk.github.io/aped-metadata/">aped-metadata</a>
+</footer>
+<script>
+(function(){
+"use strict";
+var LIVING="https://pixeldregsz-cmyk.github.io/aped-metadata/living/";
+var META="https://pixeldregsz-cmyk.github.io/aped-metadata/metadata/";
+var RUNTIME="https://aped-agent-runtime.netlify.app/mcp/";
+var latestSnapshot=null, settled=0, total=document.querySelectorAll(".card").length;
+
+function ipfs(u){
+  if(!u) return null;
+  u=String(u);
+  if(u.indexOf("ipfs://")===0) return "https://gateway.pinata.cloud/ipfs/"+u.slice(7).replace(/^ipfs\//,"");
+  return u;
+}
+function shortAddr(a){
+  if(!a) return null; a=String(a);
+  return a.length>14 ? a.slice(0,6)+"\u2026"+a.slice(-4) : a;
+}
+function text(v){
+  if(v==null) return null;
+  if(typeof v==="string") return v.trim()||null;
+  if(typeof v==="number"||typeof v==="boolean") return String(v);
+  if(Array.isArray(v)) return v.length? v.map(text).filter(Boolean).join(", ")||null : null;
+  var parts=[];
+  ["name","label","title","description","stage","look","outfit"].forEach(function(k){ if(v[k]) parts.push(String(v[k])); });
+  if(parts.length) return parts.join(" \u2014 ");
+  var keys=Object.keys(v).filter(function(k){return typeof v[k]==="string"||typeof v[k]==="number";});
+  return keys.length? keys.map(function(k){return k+": "+v[k];}).join("; ") : null;
+}
+function valid8Id(rec, fallback){
+  var badges=rec&&rec.badges;
+  if(Array.isArray(badges)){
+    for(var i=0;i<badges.length;i++){
+      var b=badges[i], s=(typeof b==="object"&&b)? JSON.stringify(b):String(b);
+      if(/valid8|founding/i.test(s)||badges.length===1){
+        var m=s.match(/1232\d{3}|12319\d{2}/);
+        if(m) return m[0];
+        if(b&&typeof b==="object"){ var id=b.valid8Id||b.agentId||b.id; if(id&&/^\d+$/.test(String(id))) return String(id); }
+      }
+    }
+  }
+  return fallback;
+}
+function fact(dl,label,value){
+  if(value==null||value==="") return;
+  var d=document.createElement("div"),dt=document.createElement("dt"),dd=document.createElement("dd");
+  dt.textContent=label; dd.textContent=value; d.appendChild(dt); d.appendChild(dd); dl.appendChild(d);
+}
+function setArt(card,url,name){
+  if(!url) return;
+  var img=card.querySelector("img.portrait"), frame=card.querySelector(".frame");
+  img.alt=(name||("ApEd #"+card.dataset.token))+" \u2014 canonical portrait";
+  img.onload=function(){frame.classList.add("has-art");};
+  img.onerror=function(){card.querySelector(".noart").textContent="Canonical portrait could not be loaded from IPFS just now.";};
+  img.src=url;
+}
+function finish(){
+  settled++;
+  if(settled<total) return;
+  var el=document.getElementById("snapshot");
+  el.textContent=latestSnapshot? ("Living records snapshot: "+latestSnapshot) :
+    "Living records not published yet \u2014 showing mint metadata until the first snapshot lands.";
+}
+function render(card,rec,fromLiving){
+  var id=card.dataset.token;
+  var name=rec.name? String(rec.name):null;
+  if(name) card.querySelector(".name").textContent=/^ApEd #/.test(name)? name : name+" \u00b7 #"+id;
+  var tier=rec.rarity&&(rec.rarity.tier||rec.rarity);
+  if(tier) card.querySelector(".tier").textContent=String(tier)+(rec.rarity&&rec.rarity.score!=null?" \u00b7 "+rec.rarity.score:"");
+  if(rec.stage) card.querySelector(".stage").textContent=String(rec.stage);
+  setArt(card, ipfs(rec.canonicalImage||rec.image), name);
+  var dl=card.querySelector(".facts"); dl.innerHTML="";
+  if(rec.generation!=null) fact(dl,"Generation",/^gen/i.test(String(rec.generation))?String(rec.generation):"Gen "+rec.generation);
+  if(rec.heldDays!=null) fact(dl,"Held",rec.heldDays+(Number(rec.heldDays)===1?" day":" days"));
+  if(rec.owner) fact(dl,"Held by",shortAddr(rec.owner));
+  if(rec.wallet) fact(dl,"Ape wallet",shortAddr(rec.wallet));
+  if(rec.agentId!=null) fact(dl,"Agent ID",String(rec.agentId));
+  if(Array.isArray(rec.events)&&rec.events.length){
+    var last=rec.events[rec.events.length-1];
+    fact(dl,"Latest event",text(last)||(rec.events.length+" recorded"));
+  }
+  var look=[];
+  var cur=text(rec.currentLook); if(cur) look.push("<b>Current look:</b> "+cur.replace(/</g,"&lt;"));
+  var closet=text(rec.closet); if(closet) look.push("<b>Closet:</b> "+closet.replace(/</g,"&lt;"));
+  card.querySelector(".look").innerHTML=look.join("<br>");
+  var links=card.querySelector(".links"); links.innerHTML="";
+  var vid=valid8Id(rec,card.dataset.valid8);
+  if(vid){
+    var ba=document.createElement("a"); ba.className="badge";
+    ba.href="https://quicksilveralgo.com/valid8/badges/"+vid;
+    ba.title="Valid8 Founding Agent badge";
+    var bi=document.createElement("img");
+    bi.src="https://quicksilveralgo.com/badge/"+vid+".svg";
+    bi.alt="Valid8 Founding Agent badge for ApEd #"+id; bi.loading="lazy";
+    bi.onerror=function(){ba.remove();};
+    ba.appendChild(bi); links.appendChild(ba);
+  }
+  var door=document.createElement("a"); door.className="door";
+  door.href=rec.endpoint||(RUNTIME+id);
+  door.textContent="Talk to this ape";
+  links.appendChild(door);
+  var recLink=document.createElement("a"); recLink.className="door";
+  recLink.href=LIVING+id; recLink.textContent="Living record";
+  links.appendChild(recLink);
+  var status=card.querySelector(".status");
+  if(fromLiving){
+    status.textContent=rec.snapshotAt? "Record snapshot: "+String(rec.snapshotAt).slice(0,10) : "";
+    if(rec.snapshotAt&&(!latestSnapshot||String(rec.snapshotAt)>latestSnapshot)) latestSnapshot=String(rec.snapshotAt).slice(0,10);
+  }else{
+    status.textContent="Living record not published yet \u2014 mint metadata shown.";
+  }
+}
+function load(card){
+  var id=card.dataset.token;
+  fetch(LIVING+id,{cache:"no-cache"}).then(function(r){
+    if(!r.ok) throw new Error(r.status);
+    return r.json();
+  }).then(function(rec){
+    render(card,rec,true); finish();
+  }).catch(function(){
+    fetch(META+id,{cache:"no-cache"}).then(function(r){
+      if(!r.ok) throw new Error(r.status);
+      return r.json();
+    }).then(function(meta){
+      var rec={name:meta.name,image:meta.image};
+      (meta.attributes||[]).forEach(function(a){
+        if(a.trait_type==="Rarity") rec.rarity={tier:a.value};
+        if(a.trait_type==="Generation") rec.generation=a.value;
+      });
+      render(card,rec,false); finish();
+    }).catch(function(){
+      card.querySelector(".status").textContent="This ape\u2019s record could not be loaded just now. The ape is fine; the paper trail is having a moment.";
+      card.querySelector(".noart").textContent="Portrait unavailable right now.";
+      render(card,{},false);
+      card.querySelector(".status").textContent="This ape\u2019s record could not be loaded just now. The ape is fine; the paper trail is having a moment.";
+      finish();
+    });
+  });
+}
+document.querySelectorAll(".card").forEach(load);
+})();
+</script>
+</body>
+</html>
